@@ -107,6 +107,9 @@ An opensource verifiable credential platform compliant to OpenID4VP & OpenID4VCI
 - **[Beckn](https://github.com/beckn)** <br>
 Beckn is an open protocol that connects consumers and providers on an interoperable network
 
+- **[Tivrin Open Source](https://github.com/Tivrin)** <br>
+Open-source MCP server, AI IDE skills pack, ATS form field guide, resume templates, and daily auto-updating global job trackers indexing 600,000+ verified roles across 33,000+ employers.
+
 ## But why?
 
 We were looking for ways to promote open source contributions among Indian developers especially students. We came across the [🇷🇺 Awesome Made by Russians](https://github.com/igoradamenko/awesome-made-by-russians) list and realised that a country wise awesome list would inspire local developers and also foster collaboration. 
