@@ -108,7 +108,7 @@ An opensource verifiable credential platform compliant to OpenID4VP & OpenID4VCI
 Beckn is an open protocol that connects consumers and providers on an interoperable network
 
 - **[Tivrin Open Source](https://github.com/Tivrin)** <br>
-Open-source MCP server, AI IDE skills pack, ATS form field guide, resume templates, and daily auto-updating global job trackers indexing 600,000+ verified roles across 33,000+ employers.
+Open-source MCP server, AI IDE skills pack, ATS form field guide, resume templates, and daily auto-updating global job trackers indexing 500,000+ verified roles across 34,000+ employers across 28 global markets.
 
 ## But why?
 
