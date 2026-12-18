@@ -62,6 +62,9 @@ Travel Mate is an android app for travellers. It provides features like choosing
 
 ### New and Noteworthy
 
+- **[waba-raw-hmac](https://github.com/kinverylong-ai/waba-raw-hmac)** by [Gurdharam Jeet Singh](https://github.com/kinverylong-ai)<br>
+Zero-dependency Meta WhatsApp Cloud API `X-Hub-Signature-256` constant-time raw-body HMAC verifier for Node.js, Express, and Fastify.
+
 - **[LeetCode Rating Predictor](https://github.com/Sagargupta16/LeetCode_Rating_Predictor)** by [Sagar Gupta](https://github.com/Sagargupta16)<br>
 LSTM-based contest rating predictor for LeetCode with 85%+ accuracy. Built with FastAPI, TensorFlow, and React.
 
