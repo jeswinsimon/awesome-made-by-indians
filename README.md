@@ -71,6 +71,9 @@ LSTM-based contest rating predictor for LeetCode with 85%+ accuracy. Built with 
 - **[Ledger Sync](https://github.com/Sagargupta16/ledger-sync)** by [Sagar Gupta](https://github.com/Sagargupta16)<br>
 Excel-to-dashboard finance app with Sankey diagrams, anomaly detection, and 20+ pages. Built with React 19, FastAPI, and PostgreSQL.
 
+- **[Indian Test Data Fixtures](https://github.com/AshayK003/indian-test-data-fixtures)** by [Ashay Kushwaha](https://github.com/AshayK003)<br>
+Checksum-valid synthetic PAN, GSTIN, IFSC, Aadhaar-format & more — generators, validators & test vectors. Stdlib-only Python.
+
 - **[Kundera](https://github.com/Impetus/Kundera)** by [Impetus](https://github.com/Impetus)<br>
 A JPA 2.1 compliant Polyglot Object-Datastore Mapping Library for NoSQL Datastores.
 
