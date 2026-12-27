@@ -91,6 +91,8 @@ A cross platform 2D game engine written in C++ for beginners.
 
 - **[ToolJet](https://github.com/ToolJet/ToolJet/)** by [Navaneeth Pk](https://github.com/Navaneeth-pk)<br>
 Opensource internal tool builder. An alternative to Retool, AppSmith, JetAdmin, Internal.io etc
+- **[Sampati](https://github.com/VayuX-Systems/Sampati-CE)** by [PragneshKumar S. Singh](https://github.com/pragnesh-singh-rajput)<br>
+India-first, local-first open-source compliance automation platform. Self-hosted with Docker, Rust core, framework packs for DPDP, CERT-In, ISO 27001 and GDPR.
 
 ## Open Source Organisations and Platforms
 
